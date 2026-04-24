@@ -22,3 +22,7 @@
 *.tmproj
 .vscode/
 examples/
+# Stale leftovers from interrupted `helm dep update` runs.
+# Subcharts are already unpacked into charts/; these tgzs otherwise
+# bloat the release Secret past its 1 MiB limit.
+tmpcharts-*/
